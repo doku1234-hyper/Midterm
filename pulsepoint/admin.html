@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<script src="js/session.js"></script>
+<script>
+securityGuard("admin");
+</script>
+
+<header class="bg-blue-900 text-white p-4">
+    <h1 class="text-xl font-bold">Admin Dashboard</h1>
+</header>
+
+<div class="flex">
+
+<nav class="hidden md:block w-64 bg-gray-800 text-white h-screen fixed">
+    <ul class="p-4 space-y-4">
+        <li>Dashboard</li>
+        <li>System Control</li>
+        <li onclick="logout()" class="cursor-pointer text-red-400">Logout</li>
+    </ul>
+</nav>
+
+<main class="md:ml-64 p-6 w-full">
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+
+<div class="bg-white p-4 rounded shadow">
+<h3 class="font-bold">Patient Alerts</h3>
+<p class="text-2xl text-red-600">3</p>
+</div>
+
+<div class="bg-white p-4 rounded shadow">
+<h3 class="font-bold">Bed Availability</h3>
+<p class="text-2xl text-green-600">12</p>
+</div>
+
+<div class="bg-white p-4 rounded shadow">
+<h3 class="font-bold">Medicine Orders</h3>
+<p class="text-2xl text-orange-500">7</p>
+</div>
+
+<div class="bg-white p-4 rounded shadow">
+<h3 class="font-bold">Database Status</h3>
+<p class="text-sm">Last backup: 08:30 AM</p>
+</div>
+
+</div>
+
+<!-- Hidden content only visible here -->
+<div class="bg-white p-4 rounded shadow">
+<h3 class="font-bold mb-2">Staff Members</h3>
+<ul class="list-disc ml-6">
+<li>Dr. Rithy Piseth</li>
+<li>Nurse Kanitha </li>
+<li>Dr. Oeng Vengku</li>
+<li>Technician Rourn Sokviseth</li>
+</ul>
+</div>
+
+</main>
+</div>
+
+</body>
+</html>
